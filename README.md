@@ -1,0 +1,1 @@
+[![argocd Latest Development Release](https://octopus-operations.octopus.app/api/Spaces-975/projects/argocd/badge/development/latest_release?label=project&style=flat-square)](https://octopus-operations.octopus.app/app#/Spaces-975/projects/argocd)
